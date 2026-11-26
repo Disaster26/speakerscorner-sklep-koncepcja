@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow" data-podglad>
+<title>Materiały do biżuterii - sklep Rękodzieło z Dukli</title>
+<meta name="description" content="Koraliki, drut jubilerski, bigle, zapięcia i narzędzia. Wszystko do zrobienia własnych kolczyków, naszyjników i bransolet.">
+<meta name="theme-color" content="#4E0F1A">
+<link rel="preload" href="fonts/manrope-rdzen.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/marcellus-rdzen.woff2" as="font" type="font/woff2" crossorigin>
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%234E0F1A'/%3E%3Cpath d='M7 29V14a9 9 0 0 1 18 0v15z' fill='none' stroke='%23fff' stroke-width='2.6'/%3E%3Ccircle cx='16' cy='15' r='3.2' fill='%23B8862B'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Marcellus;font-weight:400;font-display:swap;src:url(fonts/marcellus-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B7,U+00BB,U+00D3,U+00F3,U+2013,U+2018-2019,U+201C-201E,U+2022,U+2026}
+@font-face{font-family:Marcellus;font-weight:400;font-display:swap;src:url(fonts/marcellus-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+@font-face{font-family:Manrope;font-weight:400 800;font-display:swap;src:url(fonts/manrope-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B2,U+00B7,U+00BB,U+00D3,U+00D7,U+00F3,U+2013-2014,U+2018-2019,U+201C-201E,U+2022,U+2026,U+20AC}
+@font-face{font-family:Manrope;font-weight:400 800;font-display:swap;src:url(fonts/manrope-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+:root{--cy:#B4231C;--cy2:#931A14;--bd:#4E0F1A;--bd2:#3A0A13;--zl:#B8862B;--txt:#1F1B1D;--mut:#5E5A60;--sz:#F2F3F6;--line:#DEDFE4;--hh:64px;--w:min(calc(100vw - 32px),1280px)}
+@media (min-width:980px){:root{--hh:82px;--w:min(calc(100vw - 80px),1280px)}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:var(--hh)}
+body{margin:0;font:17px/1.6 Manrope,Arial,sans-serif;color:var(--txt);background:#fff;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.1;margin:0;color:var(--txt)}
+h2{font-size:clamp(32px,4.2vw,52px)}
+h3{font-size:22px;line-height:1.25}
+p{margin:0}
+.in{width:var(--w);margin:0 auto}
+.lead{font-size:clamp(17px,1.5vw,19px);color:var(--mut);max-width:60ch}
+/* motyw: łuk deski ikony */
+.luk{display:block;width:34px;height:22px;color:var(--zl)}
+.gl{display:flex;flex-direction:column;gap:14px;margin-bottom:clamp(28px,4vw,52px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;font:700 16.5px/1 Manrope,Arial,sans-serif;text-decoration:none;border:0;border-radius:0;cursor:pointer;white-space:nowrap;transition:background .15s}
+.btn-cy{background:var(--cy);color:#fff}.btn-cy:hover{background:var(--cy2)}
+.btn-ci{background:var(--txt);color:#fff}.btn-ci:hover{background:#000}
+.btn-ob{background:transparent;color:var(--txt);box-shadow:inset 0 0 0 1.5px var(--txt)}
+.btn svg{width:20px;height:20px}
+/* nagłówek */
+.top{position:fixed;top:0;left:0;right:0;z-index:30;height:var(--hh);background:#fff;box-shadow:0 1px 0 var(--line)}
+.top .in{height:100%;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--txt);flex:none}
+.logo svg{width:30px;height:38px;color:var(--cy)}
+.logo b{font:400 21px/1 Marcellus,Georgia,serif;display:block;letter-spacing:.01em}
+.logo span span{display:block;font-size:11.5px;letter-spacing:.14em;color:var(--mut);margin-top:5px}
+@media (min-width:980px){.logo svg{width:36px;height:46px}.logo b{font-size:26px}.logo span span{font-size:12.5px}}
+.menu{display:none}
+@media (min-width:1100px){.menu{display:flex;gap:clamp(16px,1.8vw,30px)}.menu a{text-decoration:none;font-weight:600;font-size:15.5px;padding:8px 0;border-bottom:2px solid transparent}.menu a:hover,.menu a.akt{border-color:var(--zl)}}
+.akcje{display:flex;align-items:center;gap:8px}
+.kosz{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:8px;height:46px;min-width:46px;padding:0 12px;background:var(--sz);text-decoration:none;font-weight:700;font-size:15px}
+.kosz svg{width:22px;height:22px}
+.kosz i{font-style:normal;position:absolute;top:4px;right:4px;min-width:18px;height:18px;border-radius:9px;background:var(--cy);color:#fff;font-size:11px;line-height:18px;text-align:center}
+.kosz .t{display:none}
+@media (min-width:1100px){.kosz .t{display:inline}.kosz{padding:0 16px 0 14px}.kosz i{position:static}}
+.burger{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border:0;background:var(--txt);color:#fff;cursor:pointer}
+.burger svg{width:24px;height:24px}
+@media (min-width:1100px){.burger{display:none}}
+.panel{position:fixed;inset:var(--hh) 0 0 0;background:#fff;z-index:29;padding:8px 16px 32px;display:none;flex-direction:column;overflow:auto}
+.panel.otw{display:flex}
+.panel a{padding:16px 2px;font:400 23px/1.2 Marcellus,Georgia,serif;text-decoration:none;border-bottom:1px solid var(--line)}
+.panel a.akt{color:var(--cy)}
+.panel small{display:block;font:600 12px/1 Manrope,sans-serif;letter-spacing:.12em;color:var(--mut);margin:22px 0 2px}
+/* hero */
+.hero{position:relative;margin-top:var(--hh);background:var(--bd2);color:#fff;min-height:calc(100svh - var(--hh));display:flex;flex-direction:column}
+.hero-foto{position:relative;flex:1 1 auto;min-height:min(70vw,40svh);overflow:hidden}
+.hero-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.hero-foto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(58,10,19,0) 50%,rgba(58,10,19,.75) 86%,#3A0A13 100%)}
+.hero-tekst{position:relative;z-index:2;padding:4px 0 calc(26px + env(safe-area-inset-bottom))}
+.hero h1{color:#fff;font-size:clamp(32px,9vw,44px);line-height:1.05}
+.hero .opis{margin-top:14px;font-size:16.5px;line-height:1.55;color:#F1E3E5;max-width:46ch}
+.hero .cta{margin-top:24px;display:flex;gap:10px;flex-wrap:wrap}
+.hero .cta .btn{flex:1 1 200px}
+@media (max-height:700px) and (max-width:760px){.hero h1{font-size:clamp(28px,8vw,34px)}.hero .opis{font-size:15.5px;margin-top:10px}}
+@media (min-width:761px){
+ .hero{display:block;min-height:max(620px,calc(100svh - var(--hh)))}
+ .hero-foto{position:absolute;inset:0;min-height:0}
+ .hero-foto img{object-position:60% 35%}
+ .hero-foto::after{background:linear-gradient(90deg,rgba(46,8,15,.92) 0,rgba(46,8,15,.75) 34%,rgba(46,8,15,0) 62%)}
+ .hero-tekst{min-height:max(620px,calc(100svh - var(--hh)));display:flex;align-items:center;padding:50px 0}
+ .hero-tekst .blok{width:min(600px,48%)}
+ .hero h1{font-size:clamp(44px,4.6vw,74px)}
+ .hero .opis{font-size:19px;margin-top:22px}
+ .hero .cta{margin-top:32px}.hero .cta .btn{flex:0 0 auto}
+}
+@media (min-width:761px) and (max-width:1099px){.hero-tekst .blok{width:min(540px,64%)}}
+.hero .btn-ob{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.8)}
+.pas{background:var(--txt);color:#fff;font-size:15.5px;font-weight:600}
+.pas .in{display:flex;flex-wrap:wrap;gap:4px 34px;padding:15px 0;justify-content:center;text-align:center}
+.pas span::before{content:"";display:inline-block;width:8px;height:10px;border-radius:4px 4px 0 0;background:var(--zl);margin-right:10px}
+/* kategorie */
+.sek{padding:clamp(60px,7.5vw,110px) 0}
+.sek.sz{background:var(--sz)}
+.grupy{display:grid;gap:clamp(36px,4vw,56px)}
+@media (min-width:980px){.grupy{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.grupa h3{font:700 13px/1 Manrope,sans-serif;letter-spacing:.14em;color:var(--mut);margin-bottom:16px;text-transform:none}
+.kafle{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.kafel{text-decoration:none;display:flex;flex-direction:column;gap:12px}
+.kafel .ram{aspect-ratio:4/5;border-radius:999px 999px 0 0;overflow:hidden;background:var(--sz);position:relative;box-shadow:inset 0 0 0 1px rgba(0,0,0,.04)}
+.kafel img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.kafel:hover img{transform:scale(1.03)}
+.kafel b{font:400 clamp(19px,2vw,25px)/1.2 Marcellus,Georgia,serif}
+.kafel span{color:var(--mut);font-size:15px;margin-top:-6px}
+/* produkty */
+.pasek-p{display:grid;grid-auto-flow:column;grid-auto-columns:min(74vw,290px);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
+.pasek-p>*{scroll-snap-align:start}
+@media (min-width:1100px){.pasek-p{grid-auto-flow:row;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;overflow:visible}}
+.siatka-p{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+@media (min-width:900px){.siatka-p{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}}
+.prod{background:#fff;display:flex;flex-direction:column;min-width:0}
+.prod .ram{aspect-ratio:1;overflow:hidden;background:var(--sz);display:block}
+.prod img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.prod:hover img{transform:scale(1.03)}
+.prod .op{padding:14px 2px 0;display:flex;flex-direction:column;gap:6px;flex:1}
+.prod .kat{font-size:12.5px;letter-spacing:.1em;color:var(--zl);font-weight:700}
+.prod h3{font-size:clamp(17px,1.6vw,20px)}
+.prod h3 a{text-decoration:none}
+.prod p{font-size:14.5px;color:var(--mut);line-height:1.45}
+.prod .dol{margin-top:auto;padding-top:12px;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.cena-p{font-size:14px;color:var(--mut);font-style:italic}
+.dodaj{min-height:42px;padding:0 14px;font-size:14.5px}
+.sek.sz .prod{background:transparent}
+/* idea */
+.idea{background:var(--bd);color:#EBD9DC}
+.idea .in{display:grid;gap:36px;padding:clamp(60px,7.5vw,110px) 0;align-items:center}
+@media (min-width:980px){.idea .in{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px}}
+.idea h2{color:#fff}
+.idea .luk{color:var(--zl)}
+.idea p{color:#E4CED2;margin-top:16px}
+.idea figure{margin:0;border-radius:999px 999px 0 0;overflow:hidden;max-width:620px}
+.idea figure img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:55% 50%}
+.para{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 24px;margin-top:28px;border-top:1px solid rgba(255,255,255,.18)}
+.para div{padding:16px 0;border-bottom:1px solid rgba(255,255,255,.18)}
+.para b{display:block;color:#fff;font:400 20px/1.2 Marcellus,Georgia,serif}
+.para span{font-size:14.5px;color:#D9BFC4}
+/* kroki */
+.kroki{display:grid;gap:14px;list-style:none;margin:0;padding:0;counter-reset:k}
+@media (min-width:900px){.kroki{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}}
+.kroki li{background:#fff;padding:26px 24px;display:grid;gap:8px;align-content:start;border-top:3px solid var(--zl)}
+.kroki li::before{counter-increment:k;content:counter(k);font:400 44px/1 Marcellus,Georgia,serif;color:var(--cy)}
+.kroki p{color:var(--mut);font-size:15.5px}
+/* nagłówek podstrony */
+.ph{margin-top:var(--hh);background:var(--sz);border-bottom:1px solid var(--line)}
+.ph .in{display:grid;gap:24px;padding:clamp(30px,4vw,56px) 0;align-items:center}
+@media (min-width:900px){.ph .in{grid-template-columns:minmax(0,1.4fr) minmax(0,.6fr);gap:60px}}
+.ph h1{font-size:clamp(34px,4.6vw,58px)}
+.ph p{color:var(--mut);margin-top:14px;max-width:60ch}
+.ph .ram{display:none}
+@media (min-width:900px){.ph .ram{display:block;aspect-ratio:4/5;max-height:340px;justify-self:end;border-radius:999px 999px 0 0;overflow:hidden}.ph .ram img{width:100%;height:100%;object-fit:cover}}
+.okr{font-size:14px;color:var(--mut);margin-bottom:14px}
+.okr a{text-decoration:none;color:var(--txt);font-weight:600}
+.filtry{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.filtry a{padding:9px 16px;background:var(--sz);text-decoration:none;font-size:14.5px;font-weight:600}
+.filtry a.akt{background:var(--txt);color:#fff}
+.uwaga{margin-top:28px;font-size:14.5px;color:var(--mut);background:var(--sz);padding:14px 18px;border-left:3px solid var(--zl)}
+/* karta produktu */
+.karta{display:grid;gap:30px;padding:clamp(30px,4vw,60px) 0}
+@media (min-width:900px){.karta{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:64px;align-items:start}}
+.karta .foto{background:var(--sz);aspect-ratio:1;overflow:hidden}
+.karta .foto img{width:100%;height:100%;object-fit:cover}
+.karta h1{font-size:clamp(32px,3.8vw,48px)}
+.karta .cena-d{margin-top:14px;font-size:17px;color:var(--mut);font-style:italic}
+.karta .opis-d{margin-top:18px;color:var(--mut)}
+.ilosc{display:flex;gap:10px;margin-top:24px;flex-wrap:wrap}
+.ilosc input{width:84px;height:54px;font:600 17px Manrope,sans-serif;text-align:center;border:1.5px solid var(--txt)}
+.ilosc .btn{flex:1 1 220px}
+.cechy{margin-top:28px;border-top:1px solid var(--line)}
+.cechy div{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.cechy span{color:var(--mut)}
+.cechy b{text-align:right;font-weight:600}
+/* koszyk */
+.kosz-uk{display:grid;gap:30px;padding:clamp(30px,4vw,60px) 0}
+@media (min-width:980px){.kosz-uk{grid-template-columns:minmax(0,1.4fr) minmax(0,.6fr);gap:56px;align-items:start}}
+.poz{display:grid;grid-template-columns:88px minmax(0,1fr) auto;gap:16px;align-items:center;padding:18px 0;border-bottom:1px solid var(--line)}
+.poz img{width:88px;height:88px;object-fit:cover}
+.poz b{font:400 19px/1.25 Marcellus,Georgia,serif;display:block}
+.poz span{font-size:14px;color:var(--mut)}
+.podsum{background:var(--sz);padding:26px 24px;display:grid;gap:12px}
+.podsum h2{font-size:28px}
+.podsum label{display:flex;gap:10px;align-items:flex-start;font-size:15.5px;padding:10px 0;border-bottom:1px solid var(--line)}
+.podsum input{margin-top:4px;accent-color:var(--cy)}
+.podsum .btn{width:100%;margin-top:6px}
+.podsum p{font-size:14px;color:var(--mut)}
+/* stopka */
+.stopka{background:var(--bd2);color:#D7BFC4;padding:52px 0 32px;font-size:15.5px}
+.stopka .gora{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 20px}
+@media (min-width:900px){.stopka .gora{grid-template-columns:1.4fr 1fr 1fr 1fr}}
+.stopka .logo{grid-column:1/-1;color:#fff}
+.stopka .logo span span{color:#C9A9AF}
+@media (min-width:900px){.stopka .logo{grid-column:auto;align-self:start}}
+.stopka h4{margin:0 0 10px;color:#fff;font-size:15px}
+.stopka ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.stopka a{text-decoration:none}.stopka a:hover{color:#fff}
+.stopka .dol{margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255,255,.14);display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:center;font-size:14.5px}
+.stopka .zr{font-size:12.5px;color:#A88A90;width:100%}
+.toast{position:fixed;left:50%;bottom:20px;transform:translate(-50%,140%);visibility:hidden;background:var(--txt);color:#fff;padding:14px 20px;font-size:15px;z-index:40;transition:transform .25s;max-width:calc(100vw - 32px)}
+.toast.wid{transform:translate(-50%,0);visibility:visible}
+.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
+.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
+.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.wylinka-badge svg{width:18px;height:18px;flex:none;overflow:visible}
+.wylinka-badge b{font-weight:600}
+.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
+.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
+.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
+.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
+@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="znak" viewBox="0 0 30 38"><path d="M2 37V15a13 13 0 0 1 26 0v22z" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M7 37V16a8 8 0 0 1 16 0v21" fill="none" stroke="currentColor" stroke-width="1.4" opacity=".55"/><circle cx="15" cy="16" r="3.4" fill="#B8862B"/></symbol>
+ <symbol id="luk" viewBox="0 0 34 22"><path d="M2 21V13a15 11 0 0 1 30 0v8" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="17" cy="12" r="2.6" fill="currentColor"/></symbol>
+ <symbol id="i-kosz" viewBox="0 0 24 24"><path d="M5 8h14l-1.2 12H6.2zM9 8V6a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+</svg>
+<header class="top"><div class="in">
+ <a class="logo" href="index.html" aria-label="Rękodzieło z Dukli, strona główna sklepu"><svg><use href="#znak"/></svg><span><b>Rękodzieło z Dukli</b><span>IKONY · BIŻUTERIA · MATERIAŁY</span></span></a>
+ <nav class="menu" aria-label="Kategorie"><a href="ikony.html">Ikony</a><a href="bizuteria.html">Biżuteria</a><a href="materialy-do-ikon.html">Do pisania ikon</a><a href="materialy-do-bizuterii.html" class=akt>Do biżuterii</a></nav>
+ <div class="akcje"><a class="kosz" href="koszyk.html" aria-label="Koszyk"><svg><use href="#i-kosz"/></svg><span class="t">Koszyk</span><i id="licz">2</i></a>
+ <button class="burger" aria-label="Otwórz menu" aria-expanded="false" aria-controls="panel"><svg viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
+</div></header>
+<nav class="panel" id="panel" aria-label="Menu"><a href="index.html">Strona główna</a><a href="ikony.html">Ikony</a><a href="bizuteria.html">Biżuteria</a><a href="materialy-do-ikon.html">Do pisania ikon</a><a href="materialy-do-bizuterii.html" class=akt>Do biżuterii</a><a href="koszyk.html">Koszyk</a></nav>
+<main>
+<section class="ph"><div class="in"><div><p class="okr"><a href="index.html">Sklep</a> / Do pracowni / Materiały do biżuterii</p><h1>Materiały do biżuterii</h1><p>Koraliki, drut jubilerski, bigle, zapięcia i narzędzia. Wszystko do zrobienia własnych kolczyków, naszyjników i bransolet.</p></div>
+<div class="ram"><img src="img/k-koraliki-900.webp" srcset="img/k-koraliki-600.webp 600w, img/k-koraliki-900.webp 900w" sizes="272px" width="900" height="1125" alt="Szklane koraliki w różnych kolorach wysypujące się ze słoika"></div></div></section>
+<section class="sek"><div class="in">
+ <nav class="filtry" aria-label="Kategorie"><a href="ikony.html">Ikony</a><a href="bizuteria.html">Biżuteria</a><a href="materialy-do-ikon.html">Materiały do pisania ikon</a><a href="materialy-do-bizuterii.html" class=akt>Materiały do biżuterii</a></nav>
+ <div class="siatka-p"><article class="prod"><a class="ram" href="materialy-do-bizuterii.html" tabindex="-1"><img src="img/p-koraliki-1000.webp" srcset="img/p-koraliki-600.webp 600w, img/p-koraliki-1000.webp 1000w" sizes="(min-width:1100px) 300px, (min-width:900px) 30vw, 290px" width="1000" height="1000" alt="Koraliki szklane, mix kolorów" loading=lazy decoding=async></a>
+<div class="op"><span class="kat">MATERIAŁY DO BIŻUTERII</span><h3><a href="materialy-do-bizuterii.html">Koraliki szklane, mix kolorów</a></h3><p>opakowanie do biżuterii i ozdób</p>
+<div class="dol"><span class="cena-p">cena przykładowa</span><a class="btn btn-ci dodaj" href="koszyk.html" data-dodaj>Do koszyka</a></div></div></article><article class="prod"><a class="ram" href="materialy-do-bizuterii.html" tabindex="-1"><img src="img/p-drut-1000.webp" srcset="img/p-drut-600.webp 600w, img/p-drut-1000.webp 1000w" sizes="(min-width:1100px) 300px, (min-width:900px) 30vw, 290px" width="1000" height="1000" alt="Drut jubilerski" loading=lazy decoding=async></a>
+<div class="op"><span class="kat">MATERIAŁY DO BIŻUTERII</span><h3><a href="materialy-do-bizuterii.html">Drut jubilerski</a></h3><p>do zawieszek, bigli i oplotów</p>
+<div class="dol"><span class="cena-p">cena przykładowa</span><a class="btn btn-ci dodaj" href="koszyk.html" data-dodaj>Do koszyka</a></div></div></article></div>
+ <p class="uwaga">To podgląd sklepu: zdjęcia, nazwy i opisy są przykładowe, a ceny uzupełnia się w panelu sklepu. W docelowej wersji kategoria może mieć dowolnie dużo produktów, sortowanie i filtry.</p>
+</div></section>
+</main>
+<footer class="stopka"><div class="in">
+ <div class="gora">
+  <a class="logo" href="index.html" aria-label="Rękodzieło z Dukli"><svg><use href="#znak"/></svg><span><b>Rękodzieło z Dukli</b><span>IKONY · BIŻUTERIA · MATERIAŁY</span></span></a>
+  <div><h4>Sklep</h4><ul><li><a href="ikony.html">Ikony</a></li><li><a href="bizuteria.html">Biżuteria</a></li><li><a href="materialy-do-ikon.html">Materiały do pisania ikon</a></li><li><a href="materialy-do-bizuterii.html">Materiały do biżuterii</a></li></ul></div>
+  <div><h4>Zakupy</h4><ul><li><a href="index.html#jak">Jak kupować</a></li><li><a href="koszyk.html">Koszyk</a></li><li>Regulamin sklepu</li><li>Polityka prywatności</li></ul></div>
+  <div><h4>Kontakt</h4><ul><li><a href="tel:+48660448386">660 448 386</a></li><li><a href="mailto:slawomir.chlopecki@gmail.com">slawomir.chlopecki<wbr>@gmail.com</a></li><li>38-450 Dukla</li></ul></div>
+ </div>
+ <div class="dol"><span>&copy; 2026 Rękodzieło z Dukli</span><a class="wylinka-badge" href="https://wylinka.pl/?utm_source=sklep-speakerscorner&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a><span class="zr">Zdjęcia poglądowe z Wikimedia Commons: Richard Mortel (domena publiczna), Silar (CC BY-SA 3.0), Rob Oo (CC BY 2.0), W.carter (CC BY 4.0), candi... (CC BY 2.0), Przykuta (domena publiczna), brandbook.de (CC BY-SA 2.0), Joshua Niedermayer allesistdesign (CC0), Cutietuy (CC BY-SA 3.0), Mauro Cateb (CC BY-SA 3.0), Jlamirande (CC BY-SA 4.0). Ikony na zdjęciach produktów to zabytki z Muzeum Historycznego w Sanoku i Galerii Narodowej w Oslo.</span></div>
+</div></footer>
+<div class="toast" id="toast" role="status">To podgląd sklepu: w docelowej wersji ten przycisk działa naprawdę (koszyk i płatność online).</div><script>
+(function(){
+ var b=document.querySelector('.burger'),p=document.getElementById('panel');
+ b.addEventListener('click',function(){var o=p.classList.toggle('otw');b.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':''});
+ var t=document.getElementById('toast'),tm;
+ document.querySelectorAll('[data-dodaj]').forEach(function(x){x.addEventListener('click',function(e){e.preventDefault();t.classList.add('wid');clearTimeout(tm);tm=setTimeout(function(){t.classList.remove('wid')},2600)})});
+})();
+</script></body></html>
